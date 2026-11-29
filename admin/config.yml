@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: markjconnor/lilah-comerford
+  repo: markjconnor/lilah-culliford
   branch: main
   site_domain: lustrous-mousse-ae2cec.netlify.app
 
